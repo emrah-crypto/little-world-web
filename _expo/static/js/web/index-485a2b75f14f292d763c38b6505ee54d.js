@@ -1,1 +1,0 @@
-__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var t=r(d[0]),n=r(d[1]),u=r(d[2]);function c(){const c=(0,n.useGame)(t=>t.resident);return(0,u.jsx)(t.Redirect,{href:c?'/town':'/create'})}},773,[1021,1027,6]);
